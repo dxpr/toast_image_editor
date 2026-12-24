@@ -280,7 +280,7 @@ class ImageProcessorService {
    *   Memory limit in bytes.
    */
   private function convertToBytes(string $memoryLimit): int {
-    $memoryLimit = trim($memoryLimit);
+    $memoryLimit = trim($memoryLimit, " \n\r\t\v\0");
     $metric = strtolower($memoryLimit[strlen($memoryLimit) - 1]);
     $value = (int) $memoryLimit;
 
