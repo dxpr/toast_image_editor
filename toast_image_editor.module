@@ -11,16 +11,14 @@ use Drupal\Core\Hook\Attribute\LegacyHook;
 use Drupal\toast_image_editor\Hook\ToastImageEditorHooks;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Routing\RouteMatchInterface;
-use Drupal\Core\Url;
 use Drupal\media\MediaInterface;
 
 /**
  * Implements hook_help().
  */
 #[LegacyHook]
-function toast_image_editor_help(string $route_name, RouteMatchInterface $route_match): string
-{
-    return \Drupal::service(ToastImageEditorHooks::class)->help($route_name, $route_match);
+function toast_image_editor_help(string $route_name, RouteMatchInterface $route_match): string {
+  return \Drupal::service(ToastImageEditorHooks::class)->help($route_name, $route_match);
 }
 
 /**
